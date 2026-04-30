@@ -1,0 +1,30 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="640" fill="#081420"/>
+  <rect x="836" y="-74" width="430" height="430" rx="52" transform="rotate(14 836 -74)" fill="#172554"/>
+  <rect x="946" y="257" width="238" height="238" rx="32" transform="rotate(14 946 257)" fill="#0891B2" fill-opacity="0.5"/>
+  <circle cx="1038" cy="122" r="82" fill="#38BDF8" fill-opacity="0.14"/>
+  <text x="84" y="176" fill="#E7F0F8" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">
+    Portal Sync Bot
+  </text>
+  <text x="84" y="242" fill="#67E8F9" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600">
+    Authenticated workflow automation for internal portals
+  </text>
+  <text x="84" y="322" fill="#CAD6E3" font-family="Segoe UI, Arial, sans-serif" font-size="26">
+    Log in, extract records, normalize data, remove duplicates,
+  </text>
+  <text x="84" y="362" fill="#CAD6E3" font-family="Segoe UI, Arial, sans-serif" font-size="26">
+    and sync clean outputs into spreadsheet-friendly formats.
+  </text>
+  <rect x="84" y="434" width="206" height="48" rx="24" fill="#1D4ED8"/>
+  <text x="132" y="465" fill="#EFF6FF" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600">
+    Selenium
+  </text>
+  <rect x="310" y="434" width="178" height="48" rx="24" fill="#0E7490"/>
+  <text x="360" y="465" fill="#ECFEFF" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600">
+    Python
+  </text>
+  <rect x="508" y="434" width="260" height="48" rx="24" fill="#1D4ED8"/>
+  <text x="540" y="465" fill="#EFF6FF" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600">
+    Google Sheets
+  </text>
+</svg>

@@ -7,9 +7,19 @@ name = "portal-sync-bot"
 version = "0.1.0"
 description = "Authenticated browser automation scaffold with normalization and sync logic."
 requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  {name = "Alejandro Mendivil"},
+]
+keywords = ["automation", "selenium", "browser-automation", "google-sheets", "operations"]
 dependencies = [
   "selenium>=4.21",
 ]
+
+[project.urls]
+Homepage = "https://github.com/mendivil23/portal-sync-bot"
+Repository = "https://github.com/mendivil23/portal-sync-bot"
 
 [tool.setuptools.package-dir]
 "" = "src"
